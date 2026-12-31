@@ -18,3 +18,5 @@ rosidl_generate_interfaces(${PROJECT_NAME} "msg/EStopList.msg"
 install(DIRECTORY "msg" "srv" DESTINATION "share/${PROJECT_NAME}")
 
 ament_package()
+
+# build server trial 4
