@@ -19,4 +19,4 @@ install(DIRECTORY "msg" "srv" DESTINATION "share/${PROJECT_NAME}")
 
 ament_package()
 
-# build server trial 69
+# build server trial 92
